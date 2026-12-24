@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇬🇧 English](README.md) • [🇵🇱 Polski](README_PL.md)
+[🇬🇧 English](README.md) • [🇵🇱 Polski](README_PL.md) • [Discord](https://discord.gg/JW6aVd8Tqy) • [Strona](https://www.justservices.eu/fivem/?utm_source=github)
 
 </div>
 

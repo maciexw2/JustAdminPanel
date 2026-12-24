@@ -78,7 +78,7 @@ export default function SupportTab({ onToast }) {
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
             <a
-              href="https://discord.gg/MajXduM7bz"
+              href="https://discord.gg/JW6aVd8Tqy"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary"
@@ -166,10 +166,10 @@ export default function SupportTab({ onToast }) {
 
             <div style={{ marginTop: '16px', padding: '10px 12px', borderRadius: '6px', backgroundColor: 'var(--surface-subtle)', border: '1px solid var(--border-subtle)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
               <code style={{ fontSize: '12px', color: '#a78bfa', fontFamily: 'var(--font-mono, monospace)' }}>
-                https://discord.gg/MajXduM7bz
+                https://discord.gg/JW6aVd8Tqy
               </code>
               <button
-                onClick={() => handleCopy('https://discord.gg/MajXduM7bz', 'link do Discorda')}
+                onClick={() => handleCopy('https://discord.gg/JW6aVd8Tqy', 'link do Discorda')}
                 style={{ fontSize: '11px', color: 'var(--text-muted)', background: 'none', border: 'none', cursor: 'pointer', padding: '2px 6px' }}
               >
                 {lang === 'pl' ? 'Kopiuj' : 'Copy'}
@@ -178,7 +178,7 @@ export default function SupportTab({ onToast }) {
           </div>
 
           <a
-            href="https://discord.gg/MajXduM7bz"
+            href="https://discord.gg/JW6aVd8Tqy"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
@@ -321,7 +321,7 @@ export default function SupportTab({ onToast }) {
 
           <div style={{ display: 'flex', gap: '14px', fontSize: '12px' }}>
             <a
-              href="https://discord.gg/MajXduM7bz"
+              href="https://discord.gg/JW6aVd8Tqy"
               target="_blank"
               rel="noopener noreferrer"
               style={{ color: '#a78bfa', textDecoration: 'none' }}
